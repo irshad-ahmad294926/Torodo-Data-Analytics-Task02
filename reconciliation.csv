@@ -1,0 +1,16 @@
+centre_code,shifts_reconciled,centre_litres,centre_kg,plant_kg_recorded,kg_variance_pct_recorded,plant_kg_adjusted,kg_variance_pct_adjusted,centre_fat_kg,plant_fat_kg,fat_kg_variance_pct,centre_snf_kg,plant_snf_kg,snf_kg_variance_pct,rejected_kg,diverted_litres,status,likely_cause
+C01,60,188250.2,193897.7,193261.5,-0.33,193261.5,-0.33,9130.0,9099.7,-0.33,16913.9,16852.3,-0.36,0.0,0.0,OK,Normal handling loss
+C02,60,121190.7,124826.4,124465.5,-0.29,124465.5,-0.29,5544.1,5527.3,-0.3,10828.0,10796.2,-0.29,0.0,0.0,OK,Normal handling loss
+C03,60,175058.6,180310.4,179687.5,-0.35,179687.5,-0.35,9315.8,9283.5,-0.35,15885.8,15823.0,-0.4,103.5,0.0,OK,Normal handling loss
+C04,60,86230.9,88817.8,88519.0,-0.34,88519.0,-0.34,3789.0,3778.1,-0.29,7638.4,7610.2,-0.37,52.0,0.0,OK,Normal after fixing 6 MANUAL kg rows (7-9 Nov)
+C05,60,201418.4,207461.0,205753.0,-0.82,206802.4,-0.32,10997.8,10919.0,-0.72,18353.6,18196.9,-0.85,0.0,0.0,OK,Dock scale S2 under-read before 20 Nov recalibration
+C06,60,121281.6,124920.0,123821.5,-0.88,124452.9,-0.37,5657.5,5608.8,-0.86,10785.7,10686.8,-0.92,115.0,0.0,OK,Dock scale S2 under-read before 20 Nov recalibration
+C07,60,98002.9,100943.0,100116.5,-0.82,100630.8,-0.31,4425.0,4388.5,-0.82,8694.2,8620.3,-0.85,0.0,0.0,OK,Dock scale S2 under-read before 20 Nov recalibration
+C08,60,165691.9,170662.7,169186.5,-0.86,170049.5,-0.36,8201.4,8125.5,-0.93,14946.5,14813.1,-0.89,88.0,0.0,OK,Dock scale S2 under-read before 20 Nov recalibration
+C09,60,146263.9,150651.8,149405.5,-0.83,150168.2,-0.32,7609.5,7548.2,-0.8,13225.5,13117.7,-0.81,0.0,0.0,OK,Dock scale S2 under-read before 20 Nov recalibration
+C10,60,147005.5,151415.7,150069.5,-0.89,150837.5,-0.38,6967.9,6904.3,-0.91,13122.5,13002.8,-0.91,83.0,0.0,OK,Dock scale S2 under-read before 20 Nov recalibration
+C11,60,135996.2,140076.1,138850.0,-0.88,139560.8,-0.37,6905.0,6693.1,-3.07,12296.7,11917.1,-3.09,0.0,0.0,INVESTIGATE,Solids loss on R3 E shifts from 12 Nov (new contractor); S2 scale under-read before 20 Nov
+C12,60,171962.2,177121.1,176607.0,-0.29,176607.0,-0.29,9613.3,9577.3,-0.37,15722.5,15681.3,-0.26,0.0,0.0,OK,Normal handling loss
+C13,59,88725.3,91387.1,91088.5,-0.33,91088.5,-0.33,4103.6,4087.3,-0.4,7902.1,7879.1,-0.29,112.5,1449.0,OK,"Normal on 59 shifts; 22 Nov E (1,449 L) diverted to khoa maker"
+C14,60,129924.0,133821.7,133424.0,-0.3,133424.0,-0.3,6512.9,6488.7,-0.37,11706.9,11675.4,-0.27,0.0,0.0,OK,Normal handling loss
+TOTAL,839,1977002.3,2036312.5,2024255.5,-0.59,2029555.1,-0.33,98772.8,98029.3,-0.75,178022.3,176672.2,-0.76,554.0,1449.0,INVESTIGATE,S2 under-read + C11 solids loss; remaining kg gap is normal
